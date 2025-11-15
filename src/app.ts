@@ -14,7 +14,7 @@ const allowedOrigins = [
   'http://localhost:3000',
   'http://localhost:8082',
   'http://localhost:8000',
-  'https://front-is-al73.vercel.app',
+  'https://servine-fronted-gaxl.vercel.app',
   process.env.FRONTEND_URL, // Toma la URL del .env
 ];
 
